@@ -23,8 +23,8 @@ you think it works fine, then you need a cheetah, a squirrel... so far so on.
 
 _Here comes the companion_
 
+![Screenshot of the application running](https://github.com/Solexma/aiprompt/assets/1021567/a5099a85-81f2-4d29-b19d-1a5f6040c9d1)
 
-![Screenshot of the application running](https://c10.patreonusercontent.com/4/patreon-media/p/post/98920135/60a4cdf3c7174668948e17a99a872762/eyJ3Ijo4MjB9/1.png?token-time=1709769600&token-hash=OtyKSIndesRoGMlklaM3VIYI7xhW_3VHfIeMtovzdXE%3D)
 
 ## Explain
 * **Prefix**: _high quality sticker logo of_
